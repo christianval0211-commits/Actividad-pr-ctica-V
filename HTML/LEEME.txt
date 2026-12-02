@@ -1,0 +1,14 @@
+ACTIVIDAD: HTML Y CSS
+
+Archivos incluidos:
+- index.html: estructura de la página.
+- styles.css: hoja de estilos que cambia colores, tamaños, espacios y diseño adaptable.
+- recursos/logo.svg: logo local.
+- recursos/imagen-ejemplo.svg: ilustración local.
+
+Cómo abrir:
+1. Descomprime la carpeta.
+2. Abre index.html con Google Chrome.
+3. Para modificar el diseño, abre styles.css en Visual Studio Code o Bloc de notas.
+
+Nota: el formulario es demostrativo y no envía datos a internet.

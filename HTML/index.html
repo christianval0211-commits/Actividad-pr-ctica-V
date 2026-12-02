@@ -1,0 +1,238 @@
+
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnWell | Plataforma educativa</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- MENÚ LATERAL -->
+    <aside class="sidebar">
+        <h1 class="logo">Learn<span>Well</span></h1>
+
+        <nav class="menu">
+            <a href="#" class="active">⌂ Dashboard</a>
+            <a href="#cursos">▣ Courses</a>
+            <a href="#aprendizaje">◇ My Learning</a>
+            <a href="#tareas">▤ Assignments</a>
+            <a href="#comunidad">♧ Community</a>
+            <a href="#certificados">♙ Certificates</a>
+            <a href="#configuracion">⚙ Settings</a>
+        </nav>
+
+        <div class="premium">
+            <div class="premium-icon">🐱</div>
+            <h3>Unlock Premium Content with Pro</h3>
+            <button>Upgrade Now ↗</button>
+        </div>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main-content">
+
+        <!-- BARRA SUPERIOR -->
+        <header class="topbar">
+            <input type="search" placeholder="⌕  Search for a course, lesson, etc.">
+
+            <div class="user-info">
+                <span class="points">🟠 1,256 AP</span>
+                <span class="streak">◷ 8 days</span>
+                <a href="#login" class="avatar" aria-label="Iniciar sesión">👤</a>
+            </div>
+        </header>
+
+        <!-- PANEL DE BIENVENIDA -->
+        <section class="hero">
+
+            <div class="hero-text">
+                <p>Salut, Emily!</p>
+                <h2>You've mastered<br>
+                    4 key skills<br>
+                    this week
+                </h2>
+                <button class="orange-button">View Progress ↗</button>
+            </div>
+
+            <div class="hero-illustration">📚 💡</div>
+
+            <div class="course-preview">
+                <div class="preview-card">
+                    <small>01</small>
+                    <h3>Programming<br>Basics</h3>
+                    <div class="drawing">💻</div>
+                </div>
+
+                <div class="preview-card peach">
+                    <small>02</small>
+                    <h3>Design<br>Principles</h3>
+                    <div class="drawing">🎨</div>
+                </div>
+
+                <div class="preview-card white">
+                    <small>03</small>
+                    <h3>Digital<br>Marketing</h3>
+                    <div class="drawing">📢</div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- PARTE INFERIOR -->
+        <section class="content-grid">
+
+            <!-- APRENDIZAJE -->
+            <div class="learning-section" id="aprendizaje">
+
+                <div class="module-header">
+                    <div>
+                        <small>Module 4</small>
+                        <h2>Data Science Foundations</h2>
+                    </div>
+
+                    <div class="progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill"></div>
+                        </div>
+                        <span>60%</span>
+                    </div>
+                </div>
+
+                <div class="lesson">
+                    <div class="lesson-icon">🐍</div>
+                    <div class="lesson-name">
+                        <h3>Introduction to Python</h3>
+                    </div>
+                    <p>Learn about using Python, programming and basic concepts.</p>
+                </div>
+
+                <div class="lesson">
+                    <div class="lesson-icon">▥</div>
+                    <div class="lesson-name">
+                        <h3>Data Analysis with Pandas</h3>
+                    </div>
+                    <p>Learn analysis with practical exercises and examples.</p>
+                </div>
+
+                <div class="lesson">
+                    <div class="lesson-icon">🧠</div>
+                    <div class="lesson-name">
+                        <h3>Machine Learning Concepts</h3>
+                    </div>
+                    <p>Explore modern concepts and intelligent systems.</p>
+                </div>
+
+                <div class="lesson">
+                    <div class="lesson-icon">◷</div>
+                    <div class="lesson-name">
+                        <h3>Data Visualization Techniques</h3>
+                    </div>
+                    <p>Use visual tools to understand and present information.</p>
+                </div>
+
+            </div>
+
+            <!-- PRÓXIMAS SESIONES -->
+            <aside class="sessions">
+
+                <div class="session-heading">
+                    <h2>Upcoming Sessions</h2>
+                    <a href="#">See all</a>
+                </div>
+
+                <small>Today</small>
+
+                <div class="session-card">
+                    <h3>Live Q&A: Python</h3>
+                    <p>Starts in 5 min</p>
+                    <div class="session-footer">
+                        <span>👥 👥 👥</span>
+                        <span class="tag group">● Group</span>
+                    </div>
+                </div>
+
+                <small>Tomorrow</small>
+
+                <div class="session-card">
+                    <h3>Mentorship Call</h3>
+                    <p>7:00 - 7:40 PM</p>
+                    <div class="session-footer">
+                        <span></span>
+                        <span class="tag personal">● Personal</span>
+                    </div>
+                </div>
+
+                <div class="session-card">
+                    <h3>Group Project Kick-off</h3>
+                    <p>7:00 - 7:40 PM</p>
+                    <div class="session-footer">
+                        <span></span>
+                        <span class="tag event">● Event</span>
+                    </div>
+                </div>
+
+            </aside>
+
+        </section>
+
+        <footer>
+            © 2026 LearnWell. Todos los derechos reservados.
+        </footer>
+
+    </main>
+</div>
+
+<section class="login-overlay" id="login" aria-label="Inicio de sesión">
+    <form class="login-form">
+        <a href="#" class="login-close" aria-label="Cerrar">×</a>
+
+        <div class="login-heading">
+            <span class="login-mark">LW</span>
+            <div>
+                <small>Bienvenido de nuevo</small>
+                <h2>Iniciar sesión</h2>
+            </div>
+        </div>
+
+        <label for="usuario">Usuario</label>
+        <input
+            type="text"
+            id="usuario"
+            name="usuario"
+            placeholder="Ingresa tu usuario"
+            autocomplete="username"
+            required
+        >
+
+        <label for="password">Contraseña</label>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Ingresa tu contraseña"
+            autocomplete="current-password"
+            required
+        >
+
+        <div class="login-options">
+            <label class="remember">
+                <input type="checkbox" name="recordar">
+                Recordarme
+            </label>
+            <a href="#">¿Olvidaste tu contraseña?</a>
+        </div>
+
+        <button type="submit" class="login-button">Ingresar</button>
+    </form>
+</section>
+
+</body>
+</html>
+
+
